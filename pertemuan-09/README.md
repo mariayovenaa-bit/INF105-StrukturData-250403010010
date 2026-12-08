@@ -20,3 +20,20 @@ Pohon tersebut termasuk **Complete Binary Tree**, tetapi bukan Full Binary Tree 
 4. **Bukan Skewed Binary Tree:** Pohon memiliki beberapa cabang, bukan hanya satu jalur ke kiri atau ke kanan.
 
 Jadi, berdasarkan struktur dan susunan simpulnya, pohon A–F termasuk **Complete Binary Tree**.
+
+
+
+### Dokumentasi Tugas 2
+
+![Hasil Tugas 2](screenshots/hasil_tugas_2.png)
+
+### Dokumentasi Unit Test
+
+![Hasil Unit Test](screenshots/hasil_unittest.png)
+## Pertanyaan Analisis 2
+
+Algoritma penghitungan ukuran total folder atau penghapusan direktori menggunakan Post-Order Traversal (LRN) karena prosesnya dimulai dari bagian paling bawah, yaitu file dan subfolder, kemudian dilanjutkan ke folder induknya.
+
+Dalam penghitungan ukuran folder, semua ukuran file dan subfolder harus dihitung terlebih dahulu sebelum mendapatkan ukuran total folder induk. Begitu juga saat menghapus direktori, isi folder seperti file dan subfolder harus dihapus terlebih dahulu sebelum folder induknya dihapus.
+
+Jika menggunakan Pre-Order Traversal (NLR), folder induk akan diproses terlebih dahulu sebelum anak-anaknya. Hal ini kurang sesuai karena bagian di dalam folder belum selesai diproses.

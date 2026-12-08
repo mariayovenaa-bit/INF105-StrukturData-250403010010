@@ -60,6 +60,10 @@ class BinaryTree:
 
         return kiri + kanan
 
+    # ======================================
+    # DFS REKURSIF
+    # ======================================
+
     # DFS Pre-Order
     def preorder(self, node):
         if node is None:
@@ -92,6 +96,50 @@ class BinaryTree:
             + self.postorder(node.right)
             + [node.data]
         )
+
+    # ======================================
+    # DFS TRAVERSAL SESUAI TUGAS 2
+    # ======================================
+
+    # Pre-Order: Node -> Left -> Right
+    def preorder_traversal(self, node, result=None):
+        if result is None:
+            result = []
+
+        if node is not None:
+            result.append(node.data)
+            self.preorder_traversal(node.left, result)
+            self.preorder_traversal(node.right, result)
+
+        return result
+
+    # In-Order: Left -> Node -> Right
+    def inorder_traversal(self, node, result=None):
+        if result is None:
+            result = []
+
+        if node is not None:
+            self.inorder_traversal(node.left, result)
+            result.append(node.data)
+            self.inorder_traversal(node.right, result)
+
+        return result
+
+    # Post-Order: Left -> Right -> Node
+    def postorder_traversal(self, node, result=None):
+        if result is None:
+            result = []
+
+        if node is not None:
+            self.postorder_traversal(node.left, result)
+            self.postorder_traversal(node.right, result)
+            result.append(node.data)
+
+        return result
+
+    # ======================================
+    # DFS ITERATIF
+    # ======================================
 
     # DFS Pre-Order Iteratif
     def preorder_iterative(self):
@@ -154,7 +202,10 @@ class BinaryTree:
 
         return hasil
 
-    # BFS / Level Order menggunakan LinkedQueue
+    # ======================================
+    # BFS / LEVEL ORDER
+    # ======================================
+
     def level_order(self):
         if self.root is None:
             return []
@@ -238,9 +289,13 @@ def calculate_total_size(node):
     if node is None:
         return 0
 
+    # Menghitung ukuran anak kiri
     ukuran_kiri = calculate_total_size(node.left)
+
+    # Menghitung ukuran anak kanan
     ukuran_kanan = calculate_total_size(node.right)
 
+    # Menghitung ukuran simpul sekarang
     return ukuran_kiri + ukuran_kanan + node.data["size"]
 
 
@@ -276,49 +331,88 @@ if __name__ == "__main__":
     # Menampilkan struktur pohon
     tampilkan_pohon()
 
-    # Properti Binary Tree
+    # ======================================
+    # PROPERTI BINARY TREE
+    # ======================================
+
     print("\n=== PROPERTI BINARY TREE ===")
     print("Tinggi pohon:", tree.get_height())
     print("Jumlah simpul:", tree.count_nodes())
     print("Jumlah daun:", tree.count_leaves())
 
-    # DFS Rekursif
+    # ======================================
+    # DFS REKURSIF
+    # ======================================
+
     print("\n=== DFS REKURSIF ===")
     print("Pre-Order:", tree.preorder(tree.root))
     print("In-Order:", tree.inorder(tree.root))
     print("Post-Order:", tree.postorder(tree.root))
 
-    # DFS Iteratif
+    # ======================================
+    # DFS TRAVERSAL TUGAS 2
+    # ======================================
+
+    print("\n=== DFS TRAVERSAL TUGAS 2 ===")
+    print("Pre-Order:", tree.preorder_traversal(tree.root))
+    print("In-Order:", tree.inorder_traversal(tree.root))
+    print("Post-Order:", tree.postorder_traversal(tree.root))
+
+    # ======================================
+    # DFS ITERATIF
+    # ======================================
+
     print("\n=== DFS ITERATIF ===")
     print("Pre-Order:", tree.preorder_iterative())
     print("In-Order:", tree.inorder_iterative())
     print("Post-Order:", tree.postorder_iterative())
 
-    # BFS
+    # ======================================
+    # BFS / LEVEL ORDER
+    # ======================================
+
     print("\n=== BFS / LEVEL ORDER ===")
     print("Level-Order:", tree.level_order())
 
-    # Membuat pohon direktori
-    folder_root = TreeNode({"name": "Root", "size": 0})
-    folder_root.left = TreeNode({"name": "Dokumen", "size": 0})
-    folder_root.right = TreeNode({"name": "Media", "size": 0})
+    # ======================================
+    # STUDI KASUS UKURAN DIREKTORI
+    # ======================================
 
+    folder_root = TreeNode({"name": "Root", "size": 0})
+
+    # Folder Dokumen dan Media
+    folder_root.left = TreeNode({
+        "name": "Dokumen", "size": 0
+    })
+
+    folder_root.right = TreeNode({
+        "name": "Media", "size": 0
+    })
+
+    # Isi folder Dokumen
     folder_root.left.left = TreeNode({
         "name": "Skripsi.pdf", "size": 2400
     })
+
     folder_root.left.right = TreeNode({
         "name": "Laporan.docx", "size": 600
     })
+
+    # Isi folder Media
     folder_root.right.right = TreeNode({
         "name": "Video_Demo.mp4", "size": 15000
     })
 
+    # Menghitung total ukuran direktori
     total_ukuran = calculate_total_size(folder_root)
 
     print("\n=== UKURAN DIREKTORI ===")
     print("Total ukuran Root:", total_ukuran, "KB")
 
-    # Rekonstruksi pohon
+    # ======================================
+    # REKONSTRUKSI POHON
+    # ======================================
+
     print("\n=== REKONSTRUKSI POHON ===")
 
     data_preorder = ["A", "B", "D", "E", "C", "F"]
