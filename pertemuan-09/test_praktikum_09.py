@@ -55,17 +55,16 @@ class TestBinaryTree(unittest.TestCase):
         )
 
     def test_reconstruction(self):
-        pohon = build_tree_from_traversal(
-            ["A", "B", "D", "E", "C", "F"],
-            ["D", "B", "E", "A", "C", "F"]
-        )
+        preorder = ["A", "B", "D", "E", "C", "F"]
+        inorder = ["D", "B", "E", "A", "C", "F"]
+
+        root = build_tree_from_traversal(preorder, inorder)
+        pohon = BinaryTree(root)
 
         self.assertEqual(
-            pohon.postorder(pohon.root),
+            pohon.postorder_traversal(pohon.root),
             ["D", "E", "B", "F", "C", "A"]
         )
-
-
 if __name__ == "__main__":
     unittest.main()
 

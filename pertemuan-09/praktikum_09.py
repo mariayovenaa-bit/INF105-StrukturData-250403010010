@@ -64,7 +64,7 @@ class BinaryTree:
     # DFS REKURSIF
     # ======================================
 
-    # DFS Pre-Order
+    # Pre-Order
     def preorder(self, node):
         if node is None:
             return []
@@ -75,7 +75,7 @@ class BinaryTree:
             + self.preorder(node.right)
         )
 
-    # DFS In-Order
+    # In-Order
     def inorder(self, node):
         if node is None:
             return []
@@ -86,7 +86,7 @@ class BinaryTree:
             + self.inorder(node.right)
         )
 
-    # DFS Post-Order
+    # Post-Order
     def postorder(self, node):
         if node is None:
             return []
@@ -98,7 +98,7 @@ class BinaryTree:
         )
 
     # ======================================
-    # DFS TRAVERSAL SESUAI TUGAS 2
+    # DFS TRAVERSAL TUGAS 2
     # ======================================
 
     # Pre-Order: Node -> Left -> Right
@@ -141,7 +141,7 @@ class BinaryTree:
     # DFS ITERATIF
     # ======================================
 
-    # DFS Pre-Order Iteratif
+    # Pre-Order Iteratif
     def preorder_iterative(self):
         if self.root is None:
             return []
@@ -161,7 +161,7 @@ class BinaryTree:
 
         return hasil
 
-    # DFS In-Order Iteratif
+    # In-Order Iteratif
     def inorder_iterative(self):
         hasil = []
         stack = []
@@ -178,7 +178,7 @@ class BinaryTree:
 
         return hasil
 
-    # DFS Post-Order Iteratif
+    # Post-Order Iteratif
     def postorder_iterative(self):
         if self.root is None:
             return []
@@ -203,82 +203,71 @@ class BinaryTree:
         return hasil
 
     # ======================================
-    # BFS / LEVEL ORDER
+    # BFS / LEVEL ORDER TUGAS 3
     # ======================================
 
-    def level_order(self):
+    def level_order_traversal(self):
+        """Penelusuran BFS menggunakan LinkedQueue kustom."""
+
         if self.root is None:
             return []
 
-        hasil = []
+        result = []
         queue = LinkedQueue()
         queue.enqueue(self.root)
 
         while not queue.is_empty():
-            node = queue.dequeue()
-            hasil.append(node.data)
+            current = queue.dequeue()
+            result.append(current.data)
 
-            if node.left:
-                queue.enqueue(node.left)
+            if current.left is not None:
+                queue.enqueue(current.left)
 
-            if node.right:
-                queue.enqueue(node.right)
+            if current.right is not None:
+                queue.enqueue(current.right)
 
-        return hasil
+        return result
+
+    # Mempertahankan nama lama agar Unit Test tetap berjalan
+    def level_order(self):
+        return self.level_order_traversal()
 
 
 # ==========================================
-# 3. REKONSTRUKSI POHON
+# 3. REKONSTRUKSI POHON TUGAS 3
 # ==========================================
 
-def build_tree_from_traversal(preorder, inorder):
-    if len(preorder) != len(inorder):
+def build_tree_from_traversal(preorder_list, inorder_list):
+    """Merekonstruksi Binary Tree dari Pre-Order dan In-Order."""
+
+    if len(preorder_list) != len(inorder_list):
         raise ValueError("Jumlah data traversal harus sama")
 
-    if len(set(preorder)) != len(preorder):
+    if not preorder_list or not inorder_list:
+        return None
+
+    if len(set(preorder_list)) != len(preorder_list):
         raise ValueError("Data simpul harus unik")
 
-    if set(preorder) != set(inorder):
+    if set(preorder_list) != set(inorder_list):
         raise ValueError("Data preorder dan inorder harus sama")
 
-    posisi_inorder = {
-        data: posisi for posisi, data in enumerate(inorder)
-    }
+    root_val = preorder_list[0]
+    root = TreeNode(root_val)
 
-    def buat_pohon(pre, batas_kiri, batas_kanan):
-        if batas_kiri > batas_kanan:
-            return None
+    mid_idx = inorder_list.index(root_val)
 
-        if not pre:
-            raise ValueError("Data traversal tidak valid")
+    root.left = build_tree_from_traversal(
+        preorder_list[1:mid_idx + 1],
+        inorder_list[:mid_idx]
+    )
 
-        root_data = pre[0]
-        posisi = posisi_inorder[root_data]
+    root.right = build_tree_from_traversal(
+        preorder_list[mid_idx + 1:],
+        inorder_list[mid_idx + 1:]
+    )
 
-        if posisi < batas_kiri or posisi > batas_kanan:
-            raise ValueError("Urutan traversal tidak valid")
-
-        jumlah_kiri = posisi - batas_kiri
-
-        root = TreeNode(root_data)
-
-        root.left = buat_pohon(
-            pre[1:1 + jumlah_kiri],
-            batas_kiri,
-            posisi - 1
-        )
-
-        root.right = buat_pohon(
-            pre[1 + jumlah_kiri:],
-            posisi + 1,
-            batas_kanan
-        )
-
-        return root
-
-    root = buat_pohon(preorder, 0, len(inorder) - 1)
-
-    return BinaryTree(root)
+    return root
 
 
 # ==========================================
@@ -289,13 +278,9 @@ def calculate_total_size(node):
     if node is None:
         return 0
 
-    # Menghitung ukuran anak kiri
     ukuran_kiri = calculate_total_size(node.left)
-
-    # Menghitung ukuran anak kanan
     ukuran_kanan = calculate_total_size(node.right)
 
-    # Menghitung ukuran simpul sekarang
     return ukuran_kiri + ukuran_kanan + node.data["size"]
 
 
@@ -368,11 +353,11 @@ if __name__ == "__main__":
     print("Post-Order:", tree.postorder_iterative())
 
     # ======================================
-    # BFS / LEVEL ORDER
+    # BFS / LEVEL ORDER TUGAS 3
     # ======================================
 
     print("\n=== BFS / LEVEL ORDER ===")
-    print("Level-Order:", tree.level_order())
+    print("Level-Order:", tree.level_order_traversal())
 
     # ======================================
     # STUDI KASUS UKURAN DIREKTORI
@@ -380,7 +365,6 @@ if __name__ == "__main__":
 
     folder_root = TreeNode({"name": "Root", "size": 0})
 
-    # Folder Dokumen dan Media
     folder_root.left = TreeNode({
         "name": "Dokumen", "size": 0
     })
@@ -389,7 +373,6 @@ if __name__ == "__main__":
         "name": "Media", "size": 0
     })
 
-    # Isi folder Dokumen
     folder_root.left.left = TreeNode({
         "name": "Skripsi.pdf", "size": 2400
     })
@@ -398,34 +381,34 @@ if __name__ == "__main__":
         "name": "Laporan.docx", "size": 600
     })
 
-    # Isi folder Media
     folder_root.right.right = TreeNode({
         "name": "Video_Demo.mp4", "size": 15000
     })
 
-    # Menghitung total ukuran direktori
     total_ukuran = calculate_total_size(folder_root)
 
     print("\n=== UKURAN DIREKTORI ===")
     print("Total ukuran Root:", total_ukuran, "KB")
 
     # ======================================
-    # REKONSTRUKSI POHON
+    # REKONSTRUKSI POHON TUGAS 3
     # ======================================
 
     print("\n=== REKONSTRUKSI POHON ===")
 
-    data_preorder = ["A", "B", "D", "E", "C", "F"]
-    data_inorder = ["D", "B", "E", "A", "C", "F"]
+    pre_seq = ["A", "B", "D", "E", "C", "F"]
+    in_seq = ["D", "B", "E", "A", "C", "F"]
 
-    pohon_baru = build_tree_from_traversal(
-        data_preorder,
-        data_inorder
+    root_hasil = build_tree_from_traversal(
+        pre_seq,
+        in_seq
     )
+
+    pohon_baru = BinaryTree(root_hasil)
 
     print(
         "Hasil Post-Order:",
-        pohon_baru.postorder(pohon_baru.root)
+        pohon_baru.postorder_traversal(pohon_baru.root)
     )
 
    

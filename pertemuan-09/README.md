@@ -37,3 +37,37 @@ Algoritma penghitungan ukuran total folder atau penghapusan direktori menggunaka
 Dalam penghitungan ukuran folder, semua ukuran file dan subfolder harus dihitung terlebih dahulu sebelum mendapatkan ukuran total folder induk. Begitu juga saat menghapus direktori, isi folder seperti file dan subfolder harus dihapus terlebih dahulu sebelum folder induknya dihapus.
 
 Jika menggunakan Pre-Order Traversal (NLR), folder induk akan diproses terlebih dahulu sebelum anak-anaknya. Hal ini kurang sesuai karena bagian di dalam folder belum selesai diproses.
+
+
+### Screenshot Hasil Tugas 3
+
+![Hasil Tugas 3](screenshots/hasil_tugas_3.png)
+
+### Analisis 3
+
+Tidak selalu. Binary Tree tidak dapat direkonstruksi secara unik hanya menggunakan Pre-Order dan Post-Order. Hal ini karena jika sebuah simpul hanya memiliki satu anak, kita tidak dapat mengetahui apakah anak tersebut berada di sebelah kiri atau kanan.
+
+Contoh dua pohon yang berbeda:
+
+**Pohon pertama:**
+```text
+    A
+   /
+  B
+```
+
+**Pohon kedua:**
+```text
+  A
+   \
+    B
+```
+
+Kedua pohon tersebut memiliki hasil traversal yang sama:
+
+- Pre-Order: `[A, B]`
+- Post-Order: `[B, A]`
+
+**Kesimpulan:**
+
+Pre-Order dan Post-Order saja belum cukup untuk membentuk Binary Tree secara unik. Kita membutuhkan In-Order agar susunan pohon dapat ditentukan secara unik, dengan asumsi setiap simpul memiliki nilai yang berbeda.
