@@ -27,9 +27,6 @@ Jadi, berdasarkan struktur dan susunan simpulnya, pohon A–F termasuk **Complet
 
 ![Hasil Tugas 2](screenshots/hasil_tugas_2.png)
 
-### Dokumentasi Unit Test
-
-![Hasil Unit Test](screenshots/hasil_unittest.png)
 ## Pertanyaan Analisis 2
 
 Algoritma penghitungan ukuran total folder atau penghapusan direktori menggunakan Post-Order Traversal (LRN) karena prosesnya dimulai dari bagian paling bawah, yaitu file dan subfolder, kemudian dilanjutkan ke folder induknya.
