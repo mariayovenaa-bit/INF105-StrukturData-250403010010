@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+nama : Maria Yovena Amun
+NIM  : 250403010010
+>>>>>>> e3d9215 (Melengkapi dokumentasi dan pengujian Tugas 4)
 
 ### Hasil Running Program
 ![Hasil Program](screenshots/hasil_program.png)
@@ -26,7 +31,13 @@ Jadi, berdasarkan struktur dan susunan simpulnya, pohon A–F termasuk **Complet
 
 ![Hasil Tugas 2](screenshots/hasil_tugas_2.png)
 
+<<<<<<< HEAD
 ## jawaban Analisis 2
+=======
+## Pertanyaan Analisis 2
+## jawaban Analisis 2
+>>>>>>> d6d9287 (Melengkapi dokumentasi dan pengujian Tugas 4)
+>>>>>>> e3d9215 (Melengkapi dokumentasi dan pengujian Tugas 4)
 
 Algoritma penghitungan ukuran total folder atau penghapusan direktori menggunakan Post-Order Traversal (LRN) karena prosesnya dimulai dari bagian paling bawah, yaitu file dan subfolder, kemudian dilanjutkan ke folder induknya.
 
@@ -39,8 +50,7 @@ Jika menggunakan Pre-Order Traversal (NLR), folder induk akan diproses terlebih 
 
 ![Hasil Running Tugas 3](screenshots/hasil_tugas_3.png)
 
-### jawaban Analisis 3
-
+### Jawaban Analisis 3
 Tidak selalu. Binary Tree tidak dapat direkonstruksi secara unik hanya menggunakan Pre-Order dan Post-Order. Hal ini karena jika sebuah simpul hanya memiliki satu anak, kita tidak dapat mengetahui apakah anak tersebut berada di sebelah kiri atau kanan.
 
 Contoh dua pohon yang berbeda:
@@ -64,3 +74,7 @@ Kedua pohon tersebut memiliki hasil traversal yang sama:
 - Pre-Order: `[A, B]`
 - Post-Order: `[B, A]`
 
+
+### Dokumentasi Unit Test Tugas 4
+
+![Hasil Unit Test Tugas 4](screenshots/hasil_unittest.tugas_4.png)
