@@ -1,4 +1,3 @@
-## Dokumentasi Hasil Program
 
 ### Hasil Running Program
 ![Hasil Program](screenshots/hasil_program.png)
