@@ -41,7 +41,7 @@ Jika menggunakan Pre-Order Traversal (NLR), folder induk akan diproses terlebih 
 
 ### Screenshot Hasil Tugas 3
 
-![Hasil Tugas 3](screenshots/hasil_tugas_3.png)
+![Hasil Running Tugas 3](screenshots/hasil_tugas_3.png)
 
 ### Analisis 3
 
@@ -68,6 +68,3 @@ Kedua pohon tersebut memiliki hasil traversal yang sama:
 - Pre-Order: `[A, B]`
 - Post-Order: `[B, A]`
 
-**Kesimpulan:**
-
-Pre-Order dan Post-Order saja belum cukup untuk membentuk Binary Tree secara unik. Kita membutuhkan In-Order agar susunan pohon dapat ditentukan secara unik, dengan asumsi setiap simpul memiliki nilai yang berbeda.
