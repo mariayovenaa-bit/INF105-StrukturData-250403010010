@@ -1,19 +1,14 @@
-<<<<<<< HEAD
-=======
+
 nama : Maria Yovena Amun
 NIM  : 250403010010
->>>>>>> e3d9215 (Melengkapi dokumentasi dan pengujian Tugas 4)
 
-### Hasil Running Program
+
+### Dokumentasi tugas 1
 ![Hasil Program](screenshots/hasil_program.png)
 ### 2. Hasil Unit Test
-
 ![Hasil Unit Test](screenshots/hasil_unittest.png)
 
 ### jawaban Analisis 1
-
-**Termasuk kategori apakah pohon tersebut?**
-
 Pohon tersebut termasuk **Complete Binary Tree**, tetapi bukan Full Binary Tree dan bukan Perfect Binary Tree.
 
 **Alasannya:**
@@ -31,14 +26,8 @@ Jadi, berdasarkan struktur dan susunan simpulnya, pohon A–F termasuk **Complet
 
 ![Hasil Tugas 2](screenshots/hasil_tugas_2.png)
 
-<<<<<<< HEAD
-## jawaban Analisis 2
-=======
-## Pertanyaan Analisis 2
-## jawaban Analisis 2
->>>>>>> d6d9287 (Melengkapi dokumentasi dan pengujian Tugas 4)
->>>>>>> e3d9215 (Melengkapi dokumentasi dan pengujian Tugas 4)
 
+## jawaban Analisis 2
 Algoritma penghitungan ukuran total folder atau penghapusan direktori menggunakan Post-Order Traversal (LRN) karena prosesnya dimulai dari bagian paling bawah, yaitu file dan subfolder, kemudian dilanjutkan ke folder induknya.
 
 Dalam penghitungan ukuran folder, semua ukuran file dan subfolder harus dihitung terlebih dahulu sebelum mendapatkan ukuran total folder induk. Begitu juga saat menghapus direktori, isi folder seperti file dan subfolder harus dihapus terlebih dahulu sebelum folder induknya dihapus.
