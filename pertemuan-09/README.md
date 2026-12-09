@@ -36,7 +36,7 @@ Dalam penghitungan ukuran folder, semua ukuran file dan subfolder harus dihitung
 Jika menggunakan Pre-Order Traversal (NLR), folder induk akan diproses terlebih dahulu sebelum anak-anaknya. Hal ini kurang sesuai karena bagian di dalam folder belum selesai diproses.
 
 
-### Screenshot Hasil Tugas 3
+### Dokumentasi Hasil Tugas 3
 
 ![Hasil Running Tugas 3](screenshots/hasil_tugas_3.png)
 
