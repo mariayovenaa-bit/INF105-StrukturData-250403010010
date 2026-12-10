@@ -10,10 +10,6 @@
 ![Hasil Program](screenshot/hasil_program.png)
 
 
-
-## Diagram Rotasi AVL
-
-
 ## Diagram Rotasi AVL
 
 ### Rotasi LL (Right Rotation)
