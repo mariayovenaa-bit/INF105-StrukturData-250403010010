@@ -7,8 +7,7 @@
 
 ### Dokumentasi Hasil Program
 
-![Hasil Program](screenshots/hasil_program.png)
-
+![Hasil Program](screenshot/hasil_program.png)
 ## Jawaban Analisis 1
 
 In-Order Traversal selalu menghasilkan urutan angka dari kecil ke besar karena Binary Search Tree memiliki aturan bahwa angka yang lebih kecil disimpan di sebelah kiri, sedangkan angka yang lebih besar disimpan di sebelah kanan.
