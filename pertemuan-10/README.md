@@ -13,42 +13,44 @@
 
 ## Diagram Rotasi AVL
 
-### 1. Rotasi LL (Right Rotation)
 
-```mermaid
-flowchart TD
-    subgraph A["Sebelum Rotasi LL"]
-        N30[30] --> N20[20]
-        N20 --> N10[10]
-    end
+## Diagram Rotasi AVL
 
-    subgraph B["Sesudah Rotasi LL"]
-        N20B[20] --> N10B[10]
-        N20B --> N30B[30]
-    end
+### Rotasi LL (Right Rotation)
 
-    A --> B
+Sebelum rotasi:
+```text
+      30
+     /
+    20
+   /
+  10
 ```
 
-### 2. Rotasi RR (Left Rotation)
-
-```mermaid
-flowchart TD
-    subgraph C["Sebelum Rotasi RR"]
-        N10C[10] --> N20C[20]
-        N20C --> N30C[30]
-    end
-
-    subgraph D["Sesudah Rotasi RR"]
-        N20D[20] --> N10D[10]
-        N20D --> N30D[30]
-    end
-
-    C --> D
+Sesudah rotasi:
+```text
+      20
+     /  \
+    10   30
 ```
 
+### Rotasi RR (Left Rotation)
 
+Sebelum rotasi:
+```text
+  10
+    \
+     20
+       \
+        30
+```
 
+Sesudah rotasi:
+```text
+      20
+     /  \
+    10   30
+```
 
 ## Jawaban Analisis 1
 
