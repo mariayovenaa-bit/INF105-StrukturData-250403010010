@@ -68,3 +68,19 @@ Penggantian menggunakan In-Order Predecessor atau In-Order Successor tetap menja
 - In-Order Predecessor: nilai terbesar pada subtree kiri.
 - In-Order Successor: nilai terkecil pada subtree kanan.
 Keduanya menjaga properti BST, yaitu nilai yang lebih kecil harus berada di sebelah kiri dan nilai yang lebih besar harus berada di sebelah kanan. Dengan begitu, susunan pohon tetap teratur dan valid sebagai Binary Search Tree.
+
+
+### Dokumentasi Hasil Program Tugas 3
+
+![Hasil Program Tugas 3](screenshot/hasil_program_tugas_3.png)
+
+
+## Jawaban Analisi 3
+
+Pustaka standar seperti std::map pada C++ dan TreeMap pada Java menggunakan Red-Black Tree karena struktur ini lebih cocok untuk operasi penyimpanan data secara umum.
+
+AVL Tree memiliki pencarian yang sedikit lebih cepat karena bentuk pohonnya lebih seimbang. Namun, AVL Tree membutuhkan lebih banyak proses penyesuaian atau rotasi ketika data ditambahkan dan dihapus.
+
+Red-Black Tree tidak terlalu ketat dalam menjaga keseimbangan pohon, sehingga proses penambahan dan penghapusan data biasanya membutuhkan lebih sedikit rotasi.
+
+Oleh karena itu, Red-Black Tree dipilih karena memberikan keseimbangan yang baik antara pencarian, penambahan, dan penghapusan data. Struktur ini lebih efisien untuk penggunaan umum yang sering melakukan perubahan data.
