@@ -14,6 +14,8 @@
          30      70
         /  \    /  \
        20  40  60  80
+ ```
+
 
 ### Dokumentasi Hasil Program
 
