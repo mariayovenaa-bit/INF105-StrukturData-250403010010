@@ -6,20 +6,14 @@
 
 
 
+### Diagram Binary Search Tree (BST)
 
-
-### Diagram Binary Search Tree
-
-```mermaid
-graph TD
-    A[50] --> B[30]
-    A --> C[70]
-    B --> D[20]
-    B --> E[40]
-    C --> F[60]
-    C --> G[80]
-```
-
+```text
+             50
+           /    \
+         30      70
+        /  \    /  \
+       20  40  60  80
 
 ### Dokumentasi Hasil Program
 
