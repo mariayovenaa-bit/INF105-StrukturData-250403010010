@@ -26,6 +26,9 @@ graph TD
 ![Hasil Program](screenshot/hasil_program.png)
 
 
+## Diagram Rotasi AVL
+
+
 ## Jawaban Analisis 1
 
 In-Order Traversal selalu menghasilkan urutan angka dari kecil ke besar karena Binary Search Tree memiliki aturan bahwa angka yang lebih kecil disimpan di sebelah kiri, sedangkan angka yang lebih besar disimpan di sebelah kanan.
@@ -46,7 +49,6 @@ Penggantian menggunakan In-Order Predecessor atau In-Order Successor tetap menja
 - In-Order Predecessor: nilai terbesar pada subtree kiri.
 - In-Order Successor: nilai terkecil pada subtree kanan.
 Keduanya menjaga properti BST, yaitu nilai yang lebih kecil harus berada di sebelah kiri dan nilai yang lebih besar harus berada di sebelah kanan. Dengan begitu, susunan pohon tetap teratur dan valid sebagai Binary Search Tree.
-
 
 
 
@@ -86,6 +88,10 @@ Sesudah rotasi:
       20
      /  \
     10   30
+```
+
+
+
 
 
 
