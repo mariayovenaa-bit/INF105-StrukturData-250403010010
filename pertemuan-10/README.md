@@ -84,3 +84,8 @@ AVL Tree memiliki pencarian yang sedikit lebih cepat karena bentuk pohonnya lebi
 Red-Black Tree tidak terlalu ketat dalam menjaga keseimbangan pohon, sehingga proses penambahan dan penghapusan data biasanya membutuhkan lebih sedikit rotasi.
 
 Oleh karena itu, Red-Black Tree dipilih karena memberikan keseimbangan yang baik antara pencarian, penambahan, dan penghapusan data. Struktur ini lebih efisien untuk penggunaan umum yang sering melakukan perubahan data.
+
+
+### Dokumentasi Hasil Pengujian Tugas 4
+
+![Hasil Unittest](screenshot/hasil_unittest_tugas_4.png)
