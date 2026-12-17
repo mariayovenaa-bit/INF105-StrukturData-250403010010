@@ -1,4 +1,5 @@
 Nama: Maria Yovena Amun
+
 NIM: (250403010010)
 
 
@@ -6,7 +7,7 @@ NIM: (250403010010)
 
 ![Hasil Program Tugas 1](screenshot/hasil_program_tugas_1.png)
 
-## Jawaban analisis
+## Jawaban analisis tugas 1
 
 Pada graf tak berarah (undirected), matriks memiliki pola simetris terhadap diagonal utama. Artinya, nilai pada posisi baris dan kolom yang saling berlawanan memiliki nilai yang sama.
 
