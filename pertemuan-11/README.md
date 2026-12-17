@@ -15,7 +15,6 @@ Jika terdapat 5 simpul, maka matriks memiliki ukuran 5 × 5 sehingga menyimpan 2
 
 Kompleksitas ruang GraphMatrix adalah O(V²), karena jumlah ruang penyimpanan bertambah mengikuti kuadrat jumlah simpul.
 
-Kesimpulannya, GraphMatrix membutuhkan memori lebih besar ketika jumlah simpul semakin banyak.
 
 ## Jawaban analisis tugas 1
 
