@@ -43,3 +43,31 @@ Perintah visited.add(neighbor) wajib dijalankan tepat saat simpul dimasukkan ke 
 Alasannya adalah agar setiap simpul langsung ditandai sebagai sudah dikunjungi ketika masuk ke dalam antrean. Dengan begitu, simpul yang sama tidak dimasukkan berkali-kali oleh simpul tetangganya.
 
 Jika penandaan dilakukan saat dequeue, satu simpul bisa masuk ke dalam queue berulang kali sebelum diproses. Hal ini menyebabkan penggunaan memori menjadi lebih besar dan proses BFS menjadi tidak efisien.
+
+
+## Dokumentasi tugas 3 CYCLE DETECTION 
+![Hasil Program Tugas 3](screenshot/hasil_program_tugas_3.png)
+
+
+
+## Analisis Memori Tugas 3 Cycle Detection dan Shortest Path
+
+1. Cycle Detection
+
+Metode has_cycle_undirected() menggunakan DFS dan visited set untuk mencatat simpul yang sudah dikunjungi serta variabel parent untuk melacak simpul induk.
+
+Kompleksitas ruang tambahannya adalah O(V) karena menyimpan simpul yang sudah dikunjungi dan menggunakan pemanggilan rekursif.
+
+2. Shortest Path BFS
+
+Metode shortest_path_bfs() menggunakan LinkedQueue untuk menyimpan jalur yang sedang diperiksa dan visited set untuk mencatat simpul yang sudah dikunjungi.
+
+Kompleksitas ruang tambahannya dapat mencapai O(V²) karena setiap antrean menyimpan daftar jalur (path list) yang dapat berisi beberapa simpul
+
+## Jawaban Analisis 3 – BFS dan DFS
+
+BFS selalu menjamin ditemukannya jalur terpendek berdasarkan jumlah sisi (unweighted shortest path) karena BFS menelusuri simpul secara bertahap berdasarkan tingkat jaraknya dari simpul awal.
+
+Dengan demikian, jalur yang ditemukan pertama kali menuju tujuan memiliki jumlah sisi paling sedikit.
+
+Sedangkan DFS menelusuri satu jalur sedalam mungkin sebelum mencoba jalur lainnya. Oleh karena itu, DFS bisa menemukan jalur yang lebih panjang terlebih dahulu dan tidak menjamin jalur terpendek.
