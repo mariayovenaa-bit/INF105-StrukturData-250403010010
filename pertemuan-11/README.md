@@ -26,7 +26,7 @@ Pola tersebut terjadi karena hubungan pada graf tak berarah berlaku dua arah.
 
 Jika directed=True diaktifkan, pola simetri tidak harus terbentuk karena hubungan antar simpul memiliki arah. Hubungan dari simpul 0 ke 1 belum tentu berarti terdapat hubungan dari simpul 1 ke 0.
 
-## Dokumentasi tugas 2 CYCLE DETECTION
+## Dokumentasi tugas 2 GRAPH LIST 
 ![Hasil Tugas 2](screenshot/hasil_program_tugas_2.png)
 
 ## Analisis Memori GraphList, BFS, dan DFS
