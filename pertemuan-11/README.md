@@ -7,6 +7,16 @@ NIM: (250403010010)
 
 ![Hasil Program Tugas 1](screenshot/hasil_program_tugas_1.png)
 
+### Analisis Memori GraphMatrix
+
+GraphMatrix menggunakan Adjacency Matrix berupa array dua dimensi untuk menyimpan hubungan antar simpul.
+
+Jika terdapat 5 simpul, maka matriks memiliki ukuran 5 × 5 sehingga menyimpan 25 elemen.
+
+Kompleksitas ruang GraphMatrix adalah O(V²), karena jumlah ruang penyimpanan bertambah mengikuti kuadrat jumlah simpul.
+
+Kesimpulannya, GraphMatrix membutuhkan memori lebih besar ketika jumlah simpul semakin banyak.
+
 ## Jawaban analisis tugas 1
 
 Pada graf tak berarah (undirected), matriks memiliki pola simetris terhadap diagonal utama. Artinya, nilai pada posisi baris dan kolom yang saling berlawanan memiliki nilai yang sama.
