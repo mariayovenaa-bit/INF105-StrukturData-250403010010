@@ -74,3 +74,10 @@ Sedangkan DFS menelusuri satu jalur sedalam mungkin sebelum mencoba jalur lainny
 
 ## Dokumentasi tugas 4 unittest
 ![Hasil Unittest](screenshot/hasil_unittest.png)
+
+## Analisis Memori Tugas 4 – Unittest
+Pengujian menggunakan unittest membutuhkan memori tambahan untuk menyimpan objek pengujian, data sementara, dan hasil pemeriksaan setiap metode.
+
+Pengujian dilakukan dengan membuat objek dari kelas yang diuji, menjalankan metode, kemudian membandingkan hasil aktual dengan hasil yang diharapkan menggunakan assert.
+
+Kompleksitas ruang tambahan bergantung pada jumlah data dan objek yang digunakan dalam pengujian. Jika setiap pengujian menggunakan data berukuran terbatas, kebutuhan memori tambahannya relatif kecil.
