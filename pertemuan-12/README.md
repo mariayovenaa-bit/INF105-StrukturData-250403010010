@@ -6,7 +6,7 @@ NIM: 250403010010
 ### Tugas 1 – MinHeap
 ![Hasil Program Tugas 1](screenshot/hasil_program_tugas_1.png)
 
-## Jawaban Anakisis 1
+## Jawaban Analisis 1
 Binary Heap lebih cocok disimpan menggunakan Array karena Binary Heap merupakan pohon biner lengkap. Setiap posisi elemen dapat ditentukan menggunakan indeks array sehingga tidak membutuhkan pointer untuk menghubungkan setiap node.
 
 Rumus indeks yang digunakan:
